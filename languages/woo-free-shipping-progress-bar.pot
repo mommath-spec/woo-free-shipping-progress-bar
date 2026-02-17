@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Free Shipping Progress Bar for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/krzysztofslonina/woo-free-shipping-progress-bar/issues\n"
+"POT-Creation-Date: 2026-02-17 18:50+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Manual\n"
+"X-Domain: woo-free-shipping-progress-bar\n"
+
+#: includes/class-wfsp-renderer.php
+msgid "You have free shipping!"
+msgstr ""
+
+#: includes/class-wfsp-renderer.php
+msgid "Add %amount% more to get free shipping."
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Free Shipping Progress Bar"
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Free Shipping Progress"
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Progress Bar Settings"
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Free shipping threshold"
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Message before threshold"
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Message after threshold"
+msgstr ""
+
+#: includes/class-wfsp-settings.php
+msgid "Use %amount% placeholder for remaining amount."
+msgstr ""
